@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 輸出產物
+*.dxf
+preview*.png
+mask*.png
+clean_*.png
+debug_*.png
+test_*.png
+
+# 使用者暫存檔
+*.bak
+*~
